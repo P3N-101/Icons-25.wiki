@@ -33,5 +33,10 @@ And click Import.
 
 Sit back and watch the magic! 
 
+Once complete the icons app will go from
+
+![image](https://github.com/P3N-101/ResourceKit/assets/70491094/6a194de4-e7e8-4360-9073-dddfa3a2e5ea)
+
+to
 
 
