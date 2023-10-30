@@ -8,7 +8,8 @@ I use VS Code (if you don't why not 😊), the easiest way to install the pac cl
 ## Step 2. Install the Configuration Migration Tool (CMT) with the following commands:
 
 ![downloadcmt](https://github.com/P3N-101/ResourceKit/assets/70491094/a9d8e527-c4ad-4a51-b7a7-0596aff3c8c9)
-Once completed the CMT window will open.
+
+Once completed the CMT window will open. Select import data and click on Continue.
 
 ![cmtImport](https://github.com/P3N-101/ResourceKit/assets/70491094/06714c9a-09de-472e-9ca0-5e1329e14efe)
 
