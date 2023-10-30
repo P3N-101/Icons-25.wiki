@@ -17,9 +17,11 @@ Once completed the CMT window will open. Select import data and click on Continu
 
 ![cmtlogin1](https://github.com/P3N-101/ResourceKit/assets/70491094/c5a52b86-6438-484c-99dd-c9aaaa485de3)
 
-![cmtselectzip](https://github.com/P3N-101/ResourceKit/assets/70491094/217df64f-549a-4e04-bf7b-9d309b42a9aa)
-
 ![cmtenv](https://github.com/P3N-101/ResourceKit/assets/70491094/91232527-42f2-4cc9-90c7-764d1bfe73dc)
+
+![image](https://github.com/P3N-101/ResourceKit/assets/70491094/ad3e2dab-6c05-410d-b6a0-0cca70aa12c3)
+
+
 
 
 
