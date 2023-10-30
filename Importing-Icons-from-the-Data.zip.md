@@ -15,12 +15,19 @@ Once completed the CMT window will open. Select import data and click on Continu
 
 ## Step 3. Login to the CMT
 
+Login with your 365 account.
+
 ![cmtlogin1](https://github.com/P3N-101/ResourceKit/assets/70491094/c5a52b86-6438-484c-99dd-c9aaaa485de3)
+
+Select the environment to install to.
 
 ![cmtenv](https://github.com/P3N-101/ResourceKit/assets/70491094/91232527-42f2-4cc9-90c7-764d1bfe73dc)
 
+Select the zip file.
+
 ![image](https://github.com/P3N-101/ResourceKit/assets/70491094/ad3e2dab-6c05-410d-b6a0-0cca70aa12c3)
 
+And click Import.
 ![cmtloading](https://github.com/P3N-101/ResourceKit/assets/70491094/e1faa102-53e0-4603-a680-5c97b2afe540)
 
 Sit back and watch the magic! 
