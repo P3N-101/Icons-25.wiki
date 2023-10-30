@@ -21,7 +21,9 @@ Once completed the CMT window will open. Select import data and click on Continu
 
 ![image](https://github.com/P3N-101/ResourceKit/assets/70491094/ad3e2dab-6c05-410d-b6a0-0cca70aa12c3)
 
+![cmtloading](https://github.com/P3N-101/ResourceKit/assets/70491094/e1faa102-53e0-4603-a680-5c97b2afe540)
 
+Sit back and watch the magic! 
 
 
 
