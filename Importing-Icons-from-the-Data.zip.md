@@ -10,6 +10,7 @@ I use VS Code (if you don't why not 😊), the easiest way to install the pac cl
 ![downloadcmt](https://github.com/P3N-101/ResourceKit/assets/70491094/a9d8e527-c4ad-4a51-b7a7-0596aff3c8c9)
 Once completed the CMT window will open.
 
+![cmtImport](https://github.com/P3N-101/ResourceKit/assets/70491094/06714c9a-09de-472e-9ca0-5e1329e14efe)
 
 ## Step 3. Login to the CMT
 
@@ -19,5 +20,5 @@ Once completed the CMT window will open.
 
 ![cmtenv](https://github.com/P3N-101/ResourceKit/assets/70491094/91232527-42f2-4cc9-90c7-764d1bfe73dc)
 
-![cmtImport](https://github.com/P3N-101/ResourceKit/assets/70491094/06714c9a-09de-472e-9ca0-5e1329e14efe)
+
 
